@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Community Help Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 Community Help Platform</h1>
+        <p>Report and track issues in your community</p>
+    </header>
+
+    <!-- Form -->
+    <section class="form-container">
+        <input type="text" id="title" placeholder="Enter problem title">
+        <textarea id="description" placeholder="Describe the problem..."></textarea>
+        <button id="addBtn">Add Problem</button>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <button onclick="filterProblems('all')">All</button>
+        <button onclick="filterProblems('pending')">Pending</button>
+        <button onclick="filterProblems('solved')">Solved</button>
+    </section>
+
+    <!-- Problems -->
+    <section id="problemsContainer"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
